@@ -1,0 +1,147 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-03",
+ "source": "claude-code",
+ "asOf": "2026-12-02T22:40:28+00:00",
+ "price": 3660.96,
+ "trend": {
+  "daily": "down",
+  "h4": "down",
+  "h1": "range",
+  "m15": "up"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3654.11,
+  "e75": 3625.84,
+  "e200": 3650.31
+ },
+ "levels": {
+  "prevHigh": 3679.935,
+  "prevLow": 3570.99,
+  "weekHigh": 3704.49,
+  "weekLow": 3570.99,
+  "recentHigh": 3680.86,
+  "recentLow": 3569.66
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3680.86,
+   "low": 3612.06
+  },
+  "newyork": {
+   "high": 3680.86,
+   "low": 3630.66
+  }
+ },
+ "scenarios": {
+  "bull": "ロング案：上位足と逆なので短期・小さめに限る。3650〜3654（1H EMA200・EMA10）への押しを割らずに、15 分足で白（a、今 24.7）が 20〜35 の帯から水色（b、今 77.9）側へ向かって再び上抜け、紫（上向き・広がり 30.9）が開き続けたら押し目買い。SL は 3640 の下（深くても 3626＝1H EMA75 の下）。狙いは 3680（前日高値・直近高値）、実体で上抜けて押しを作れば 3704（週高値）まで。4H の紫（14〜20 に収束・横ばい）の中で白（55.5）が水色（46.7）を上抜けており、ここから紫が上に開くなら反発が続く形。",
+  "bear": "ショート案：日足・4H の向きに沿う。3680（前日高値・直近高値）付近で頭を抑えられ、15 分足で白が水色を 65〜80 の帯で下抜け、紫の向きが下に変わったら戻り売り。SL は 3685 の上。狙いは 3650（1H EMA200）→3626（1H EMA75）。3650 を実体で割れて戻りを売れれば 3600〜3571（前日安値・週安値）まで。4H の紫が低い位置で収束しているため、売りは伸びにくいことを前提に利確を早める。",
+  "noTrade": "見送る条件：ISM 非製造業景況指数（重要度 high）が日本時間 3 日 24:00（4 日 0:00）にあるので、その前後 30 分は新規を避ける。4H の紫の広がりが 6.2 と小さい収束中で方向が出ていないため、15 分足だけで追わない。3654〜3680 の中間（前日高値と 1H EMA の間）での飛び乗り、上位足と逆のロングを大きく持つこと、22:30 の新規失業保険申請件数の直前の新規も避ける。"
+ },
+ "bias": "wait",
+ "summary": "日足・4H は下向きのまま、前日は 3571（週安値）まで売られてから 3680 手前まで強く戻し、1H の EMA200（3650）の上で引けた。中長期は下、短期は反発の局面で、いちばん意識されるのは前日高値 3680 と、1H EMA200・EMA10 が重なる 3650〜3654。",
+ "events": [
+  {
+   "time": "00:00",
+   "name": "ISM Services PMI",
+   "importance": "high"
+  },
+  {
+   "time": "00:00",
+   "name": "Durable Goods Orders Ex Transp MoM Final",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "Factory Orders MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Ethanol Production",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Ethanol Stocks",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Crude Oil Stocks Change",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Gasoline Stocks Change",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Crude Oil Exports Change",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "USDA Pork Net Export Sales",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "USDA Pork Gross Export Sales",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Initial Jobless Claims",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 24.7,
+   "b": 77.9,
+   "c": 61.5,
+   "purple": [
+    78.5,
+    69.5,
+    63.9,
+    55.2,
+    47.6
+   ],
+   "spread": 30.9,
+   "slope": 3.9,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1796247900
+  },
+  "h4": {
+   "a": 55.5,
+   "b": 46.7,
+   "c": 59.6,
+   "purple": [
+    19.2,
+    16.6,
+    15.4,
+    14.3,
+    20.5
+   ],
+   "spread": 6.2,
+   "slope": 0.7,
+   "trend": "flat",
+   "cross": null,
+   "bar_t": 1796220000
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -25.14 ずらしたもの",
+  "前日高安は、取得時点で日足がまだ新しい足を作っていなかったため、最後の確定足（12/2 NY セッション）の値を使った",
+  "アジア時間の高安は取得時点では未形成のため null",
+  "events の 00:30（EIA）は日本時間 3 日 0:30 で、取得時点で発表済み"
+ ]
+}
