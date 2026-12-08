@@ -1,0 +1,158 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-09",
+ "source": "claude-code",
+ "asOf": "2026-12-08T22:40:09+00:00",
+ "price": 3758.9,
+ "trend": {
+  "daily": "down",
+  "h4": "range",
+  "h1": "up",
+  "m15": "range"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3766.27,
+  "e75": 3747.54,
+  "e200": 3709.48
+ },
+ "levels": {
+  "prevHigh": 3801.34,
+  "prevLow": 3754.93,
+  "weekHigh": 3823.34,
+  "weekLow": 3747.495,
+  "recentHigh": 3801.6,
+  "recentLow": 3754.2
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3801.6,
+   "low": 3756.8
+  },
+  "newyork": {
+   "high": 3801.6,
+   "low": 3754.2
+  }
+ },
+ "scenarios": {
+  "bull": "ロング案：3747〜3755（前日安値・今週安値・1H EMA75）を実体で割らずに 15 分足が安値を切り上げ、白（a、今 20.1）が水色（b、19.0）を 20〜35 の帯で上抜けたまま紫（今 42〜56・下向き）が上を向いて開き始めたら押し目買い。SL は 3745 の下。狙いは 3785→3801（前日高値）、3801 を実体で抜けて押しを作れば 3823（今週高値）まで追随可。4H は白（56.4）が水色（73.0）の下にあり売りの形なので、3785〜3801 では利確を早める。",
+  "bear": "ショート案：3747（今週安値・1H EMA75）を実体で割れて戻りが 3755〜3760 で止まり、15 分の紫が下向きに広がり始めたら戻り売り。SL は 3765 の上。狙いは 3730→3709（1H EMA200）。または 3785〜3801（前日高値）へ戻して上ヒゲ・包み足が出て白が水色を 65〜80 の帯で下抜けたら売り、SL は 3805 の上。根拠：4H の BOB EDGE は白（56.4）が水色（73.0）を上から下に抜けた売りの形で、火曜は高値 3801 から売られて安値引け。ただし 4H の紫（21〜47）はまだ上向きで、日足の急騰直後なので深追いしない。",
+  "noTrade": "見送る条件：3747〜3760 に居るうちは支持帯の真上で上下どちらにも振れやすく、新規しない。15 分は白 20.1 と売られすぎ帯で紫が下向き、4H は白が水色を下抜けながら紫は上向きと、上位足と下位足の BOB EDGE が逆を向いているので、どちらかにそろうまで待つ。重要度 high の指標は日本時間 10日 0:00（今夜 24:00）の中古住宅販売件数で、前後 30 分は新規を避ける。21:00 の MBA 住宅ローン金利は重要度 mid。ロンドン勢が入る 16:00〜17:00 の初動も様子見。"
+ },
+ "bias": "wait",
+ "summary": "先週からの急騰（3550→3823）のあと、月曜に 3823 の高値を付けて火曜は 3801 から売られ 3758.9 と安値圏で引けた陰線。日足は下向き判定・4H は横ばい・1H は上向きで方向がそろわない。いちばん意識されるのは今いる 3747〜3755（前日安値・今週安値・1H EMA75 が重なる）で、ここを守るか割るかで今日の方向が決まる。上は 3785〜3801（前日高値）、下は 3709（1H EMA200）。",
+ "events": [
+  {
+   "time": "00:00",
+   "name": "Existing Home Sales",
+   "importance": "high"
+  },
+  {
+   "time": "00:00",
+   "name": "Existing Home Sales MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "10-Year Note Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "10-Year Note Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "10-Year Note Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "06:30",
+   "name": "API Crude Oil Stock Change",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 5/1 ARM Contract Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 5/1 ARM Effective Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 15-Year Mortgage Contract Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 15-Year Mortgage Effective Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 15-Year Mortgage Points",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 30-Year Mortgage Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 5/1 ARM Points",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 20.1,
+   "b": 19.0,
+   "c": 25.0,
+   "purple": [
+    42.3,
+    47.4,
+    53.1,
+    46.4,
+    55.9
+   ],
+   "spread": 13.6,
+   "slope": -3.7,
+   "trend": "down",
+   "cross": null,
+   "bar_t": 1796766300
+  },
+  "h4": {
+   "a": 56.4,
+   "b": 73.0,
+   "c": 82.7,
+   "purple": [
+    47.0,
+    37.4,
+    29.8,
+    24.5,
+    21.0
+   ],
+   "spread": 25.9,
+   "slope": 4.3,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1796738400
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -24.70 ずらしたもの",
+  "prevHigh/prevLow は TradingView 日足の最後の完成足＝火曜（12/8、NY 17:00 区切り）の高安。作成時刻（JST 水曜 7:40）は日次ブレイク中で 12/9 の日足はまだ無いため、最後の足を前日として採用。weekHigh/weekLow は今週（月・火）の高安。",
+  "price は 15 分足の最終足（NY 17:00 クローズ）の終値。",
+  "sessions の asia はまだ始まっていないため null。",
+  "経済指標は TradingView カレンダー（USD・重要度 mid 以上）。03:00 の 10 年債入札と 06:30 の API 原油在庫は発表済み。今日残るのは 21:00 の MBA 住宅ローン金利（mid）と 10日 0:00 の中古住宅販売件数（high）。"
+ ]
+}
