@@ -1,0 +1,152 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-10",
+ "source": "claude-code",
+ "asOf": "2026-12-09T22:40:18+00:00",
+ "price": 3833.465,
+ "trend": {
+  "daily": "down",
+  "h4": "range",
+  "h1": "up",
+  "m15": "up"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3808.3,
+  "e75": 3765.06,
+  "e200": 3724.3
+ },
+ "levels": {
+  "prevHigh": 3854.375,
+  "prevLow": 3717.665,
+  "weekHigh": 3854.375,
+  "weekLow": 3717.665,
+  "recentHigh": 3855.865,
+  "recentLow": 3714.665
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3816.365,
+   "low": 3755.465
+  },
+  "newyork": {
+   "high": 3855.865,
+   "low": 3714.665
+  }
+ },
+ "scenarios": {
+  "bull": "ロング案：3800〜3810（FOMC 前の高値帯・ロンドン高値 3816・1H EMA10 3808）まで押して実体で割らずに 15 分足が安値を切り上げ、白（今 80.8）が 40〜50 まで下がってから水色を再び上抜け、紫（今 50〜69・上向き）が上を向いたままなら押し目買い。SL は 3790 の下。狙いは 3840→3854（前日・今週高値）、3854 を実体で抜けて押しを作れば上に節目がないので追随可。4H も紫（24〜56）が上向きで広がり（32）があり、流れは買い方向。ただし CPI 前なので 3840 付近で利確を早める。",
+  "bear": "ショート案：3854 付近へ再び上げて上ヒゲ・包み足が出て、15 分の白が水色を 65〜80 の帯で下抜け、紫が下を向き始めたら逆張りの戻り売り。SL は 3860 の上。狙いは 3810→3800。または 3800 を実体で割れて戻りが 3805〜3810 で止まったら売り、SL は 3822 の上、狙いは 3765（1H EMA75）→ 3740。根拠：15 分は白 80.8・水色 80.4 と買われすぎ帯で重なり、下抜けすれば順張り売りの形。ただし 1H・4H とも紫は上向きで上位足と逆なので、サイズは小さく深追いしない。",
+  "noTrade": "見送る条件：重要度 high の指標は日本時間 22:30 の CPI（コア含む）で、前後 30 分は新規を避ける。22:30 には新規失業保険申請件数も重なる。FOMC 直後で 1 日の値幅が 3717〜3854 と大きく、東京時間は値が飛びやすいので 3810〜3840 の真ん中に居るうちは手を出さない。15 分の白と水色が 80 付近で重なって方向が決まっていないので、どちらかにクロスして紫の広がりが出るまで待つ。ロンドン勢が入る 16:00〜17:00 の初動も様子見。"
+ },
+ "bias": "wait",
+ "summary": "FOMC（4:00）で 3717.7 まで振られたあと 3854.4 へ急伸し、3833.5 と高値圏で引けた長い下ヒゲの陽線。前日高安＝今週高安（3854.4 / 3717.7）になり、今夜 22:30 に CPI を控える。いちばん意識されるのは上の 3854.4（前日・今週高値）と、下の 3800〜3810（FOMC 前の高値帯・1H EMA10）。1H は EMA10/75/200 すべての上で上向きだが、15 分の BOB EDGE は白 80.8・水色 80.4 と買われすぎ帯で重なっており、まずは押しを待つ場面。",
+ "events": [
+  {
+   "time": "00:00",
+   "name": "Existing Home Sales",
+   "importance": "high"
+  },
+  {
+   "time": "00:00",
+   "name": "Existing Home Sales MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Crude Oil Stocks Change",
+   "importance": "mid"
+  },
+  {
+   "time": "04:00",
+   "name": "Interest Rate",
+   "importance": "high"
+  },
+  {
+   "time": "04:00",
+   "name": "Interest Rate on Reserve Balances",
+   "importance": "mid"
+  },
+  {
+   "time": "04:00",
+   "name": "Interest Rate Projection - 3rd Yr",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Core Inflation Rate MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "Core Inflation Rate YoY",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "Inflation Rate MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "Inflation Rate YoY",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "CPI",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Initial Jobless Claims",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 80.8,
+   "b": 80.4,
+   "c": 52.0,
+   "purple": [
+    69.0,
+    63.8,
+    59.5,
+    56.8,
+    50.3
+   ],
+   "spread": 18.6,
+   "slope": 3.5,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1796852700
+  },
+  "h4": {
+   "a": 56.1,
+   "b": 59.8,
+   "c": 79.8,
+   "purple": [
+    55.7,
+    44.3,
+    34.4,
+    27.8,
+    23.6
+   ],
+   "spread": 32.2,
+   "slope": 4.3,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1796824800
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -25.34 ずらしたもの",
+  "asia セッションの高安は取得時点で未形成のため null。",
+  "前日高安は TradingView 日足の最後の足（12/9 NY セッション、取得時点で引け直後・翌日の足は未生成）を使用。今週高安と同値。",
+  "FOMC（4:00）と中古住宅販売件数（0:00）は取得時点で発表済み。"
+ ]
+}
