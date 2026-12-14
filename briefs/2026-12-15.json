@@ -1,0 +1,146 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-15",
+ "source": "claude-code",
+ "asOf": "2026-12-14T22:34:08+00:00",
+ "price": 3665.98,
+ "trend": {
+  "daily": "down",
+  "h4": "down",
+  "h1": "down",
+  "m15": "down"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3672.41,
+  "e75": 3713.17,
+  "e200": 3719.71
+ },
+ "levels": {
+  "prevHigh": 3747.66,
+  "prevLow": 3654.43,
+  "weekHigh": 3747.66,
+  "weekLow": 3654.43,
+  "recentHigh": 3749.98,
+  "recentLow": 3655.28
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3719.18,
+   "low": 3665.88
+  },
+  "newyork": {
+   "high": 3714.08,
+   "low": 3655.28
+  }
+ },
+ "scenarios": {
+  "bull": "ロング案：3654〜3641 の帯を一度割ってから 15分足の実体で 3655 の上に戻す（下ヒゲで切り返す）のを待ち、押し目で 3654 を割らなければ入る。SL の目安は切り返し安値の少し下。根拠は 4時間足の BOB EDGE：水色（b）30.0 の 20〜35 帯で白（a）30.1 がちょうど重なっており、ここで白が上抜ければ順張り買いの形。紫の向きも上で広がり 39.8 と拡散中。狙いは 1時間 EMA10 の 3672 → 3700 → EMA75 の 3713 まで。ただし上位足の値動きは下向きなので、3713〜3720 帯より上は追わない。",
+  "bear": "ショート案：1時間 EMA75/200 の 3713〜3720 帯、または月曜ロンドン高値 3719 まで戻したところで頭を抑えられ、15分足の白（a）が水色（b）を下抜けたら売り。SL の目安は戻り高値（3720 付近なら 3725〜3730）の上。根拠は全時間軸が下向きで、15分足 BOB EDGE の紫の向きも下。狙いは 3672 → 前日安値 3654 → 先週安値 3641。3654 のすぐ上（現在値付近）で飛び乗るのは避け、戻りを待つ。",
+  "noTrade": "見送る条件：(1) 日本時間 22:30 の PPI（重要度 high）の前後 30 分は新規を控える。同時刻に NY 連銀製造業指数、22:15 に ADP 週次もある。(2) 15分足の紫の広がりが 24.4 と小さめで収束中。広がり始めるまでは様子見。(3) 3654〜3672 の狭い帯の中（前日安値と 1時間 EMA10 の間）で方向が出ていないときは入らない。(4) 4時間足 BOB EDGE は買いの形になりかけているが値動きは下向きで方向が食い違っているので、どちらかに揃うまで待つ。"
+ },
+ "bias": "short",
+ "summary": "日足・4時間・1時間とも下向きで、戻り売り目線の一日。月曜は 3747 まで戻してから 3654 まで押し、現在は前日安値＝今週安値 3654 のすぐ上。いちばん意識されるのは下の 3654〜3655（割れると先週安値 3641 が見える）と、上の 1時間 EMA75/200 の 3713〜3720 帯。",
+ "events": [
+  {
+   "time": "01:30",
+   "name": "3-Month Bill Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "3-Month Bill Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "3-Month Bill Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "6-Month Bill Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "6-Month Bill Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "6-Month Bill Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "22:15",
+   "name": "ADP Employment Change Weekly",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "NY Empire State Manufacturing Index",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "PPI MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "Core PPI MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "PPI Machinery Manufacturing",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 45.6,
+   "b": 45.0,
+   "c": 14.2,
+   "purple": [
+    16.5,
+    16.0,
+    27.2,
+    40.4,
+    37.1
+   ],
+   "spread": 24.4,
+   "slope": -2.3,
+   "trend": "down",
+   "cross": null,
+   "bar_t": 1797284700
+  },
+  "h4": {
+   "a": 30.1,
+   "b": 30.0,
+   "c": 52.4,
+   "purple": [
+    70.2,
+    59.2,
+    48.2,
+    35.4,
+    30.4
+   ],
+   "spread": 39.8,
+   "slope": 2.5,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1797256800
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -20.52 ずらしたもの",
+  "日足の新しい足（NY 17:00 ＝日本時間 7:00 区切り）が取得時点でまだ出ていなかったため、前日高安は直近の完了足（月曜 12/14 セッション）の高安を使用。今週高安も同じ足。",
+  "アジア時間の高安はまだ始まっていないため null。"
+ ]
+}
