@@ -1,0 +1,126 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-18",
+ "source": "claude-code",
+ "asOf": "2026-12-17T22:34:50+00:00",
+ "price": 3695.06,
+ "trend": {
+  "daily": "down",
+  "h4": "down",
+  "h1": "range",
+  "m15": "up"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3694.57,
+  "e75": 3685.51,
+  "e200": 3700.99
+ },
+ "levels": {
+  "prevHigh": 3719.3,
+  "prevLow": 3653.015,
+  "weekHigh": 3747.66,
+  "weekLow": 3613.645,
+  "recentHigh": 3719.96,
+  "recentLow": 3651.86
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3699.06,
+   "low": 3660.36
+  },
+  "newyork": {
+   "high": 3719.96,
+   "low": 3660.36
+  }
+ },
+ "scenarios": {
+  "bull": "3701（1H EMA200）を上抜け、3719〜3720（前日高値・NY高値）を15分足の実体で超えて、押しで3720付近が支えになったら順張り買い。SLは3700割れが目安。根拠：4HのBOB EDGEは白84で紫が35→66へ上向きに広がり始め（拡散開始）、15分の紫も80前後と高い位置で短期は上向き。上の目標は週高値3747。",
+  "bear": "3719〜3747のゾーンで上げ止まり、15分足で3701（EMA200）を再び下抜けたら日足・4Hの下向きに沿った戻り売り。SLは直近高値の上（3720超え、3747付近で入るなら3750超え）。根拠：日足・4Hは下向き継続、週足は2週連続の下げ、15分の白が6まで落ちて短期の上昇の勢いが弱っている。下は3653、割れると3613。",
+  "noTrade": "3685〜3701（1H EMA75とEMA200の間）に挟まれている間は方向感なしで見送り。4Hと15分の紫の向きがどちらもflatで、広がりが縮む（収束）なら動き出すまで待つ。重要度highの指標は無し。中程度は22:30 経常収支、翌0:00 ミシガン消費者信頼感確報。日本時間の早朝（NYクローズ直後）は値が薄いので飛びつかない。"
+ },
+ "bias": "wait",
+ "summary": "日足・4Hは下向きのまま。前日は3653まで売られたあと3719まで戻し3695で引けた戻り局面で、上は1時間足EMA200（約3701）と前日高値3719、下は前日安値3653と週安値3613が意識される。どちらに抜けるかを待つ日。",
+ "events": [
+  {
+   "time": "00:00",
+   "name": "Pending Home Sales Index",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "Pending Home Sales MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "Michigan Consumer Sentiment Final",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "4-Week Bill Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "4-Week Bill Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "4-Week Bill Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Current Account",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 6.0,
+   "b": 54.9,
+   "c": 74.9,
+   "purple": [
+    79.7,
+    82.8,
+    83.0,
+    72.7,
+    61.6
+   ],
+   "spread": 21.4,
+   "slope": 0.4,
+   "trend": "flat",
+   "cross": null,
+   "bar_t": 1797543900
+  },
+  "h4": {
+   "a": 84.3,
+   "b": 37.2,
+   "c": 22.6,
+   "purple": [
+    64.8,
+    65.9,
+    56.0,
+    42.4,
+    35.0
+   ],
+   "spread": 31.0,
+   "slope": 0.1,
+   "trend": "flat",
+   "cross": null,
+   "bar_t": 1797516000
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -19.14 ずらしたもの",
+  "取得は日本時間7:30頃（NYクローズ直後の休場帯）。前日高安は直近に確定した日足（12/17 NY）の値",
+  "本日は重要度highの米指標なし"
+ ]
+}
