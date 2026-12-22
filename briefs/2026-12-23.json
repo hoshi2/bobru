@@ -1,0 +1,259 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-23",
+ "source": "claude-code",
+ "asOf": "2026-12-22T22:34:43+00:00",
+ "price": 3599.775,
+ "trend": {
+  "daily": "down",
+  "h4": "down",
+  "h1": "down",
+  "m15": "range"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3597.01,
+  "e75": 3630.94,
+  "e200": 3666.66
+ },
+ "levels": {
+  "prevHigh": 3630.0,
+  "prevLow": 3567.93,
+  "weekHigh": 3690.31,
+  "weekLow": 3567.93,
+  "recentHigh": 3630.375,
+  "recentLow": 3567.875
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3622.375,
+   "low": 3567.875
+  },
+  "newyork": {
+   "high": 3622.375,
+   "low": 3567.875
+  }
+ },
+ "scenarios": {
+  "bull": "ロング案：3622〜3631 の戻り高値帯を 15 分足の実体で上抜け、押し目で 3622 を割らずに保てたら、週高値 3690 方向への戻りを狙う。SL は 3610 割れ（押し安値の下）を目安。根拠：15 分の BOB EDGE は白 83・水色 73 で紫が上向きに広がり始め（広がり 21）、短期の反発は続きやすい形。ただし 4H の紫は下向きなので、上位足と逆方向の戻り狙いとして小さく。",
+  "bear": "ショート案：3622〜3631（NY 高値・前日高値・1H EMA75）まで戻して上げ止まり、15 分足の実体で 3610 を割り返したら売り。または 3568 を割ってから戻しで 3568 が抵抗になるのを確認して売る。SL は 3635 超え（EMA75 の上）を目安。根拠：日足・4H・1H がすべて下向きで、4H の BOB EDGE は白 17・水色 13 の低い帯で紫も下向き（広がり 20）。ただし 15 分の水色 73 は高い帯なので、65〜80 からの白の下抜けを待つ。",
+  "noTrade": "見送る条件：日本時間 22:30 に重要度 high の米指標（コア PCE・個人所得・個人消費・GDP 確報・耐久財受注）が集中するので、22:00〜23:00 ごろは新規を避け、発表後の方向を見てから。3570〜3600 の真ん中（火曜安値と 1H EMA10 の間）での往復は手を出さない。15 分の紫の広がりが縮んで横ばいになったら収束中なので動くまで待つ。年末の薄商いで値が飛びやすい点も注意。"
+ },
+ "bias": "short",
+ "summary": "日足・4H・1H がそろって下向きで、火曜は前日安値 3612 を割って 3568（今週安値）まで下げ、NY 後半に 3600 前後まで戻して引けた。価格は 1H の EMA75（3631 付近）・EMA200（3667 付近）の下で、1H EMA10（3597 付近）に乗った程度。いちばん意識されるのは下の 3568（火曜安値＝今週安値）と、上の 3622〜3631（NY 高値・前日高値・1H EMA75）。戻り売りが基本だが、15 分は反発局面なので追いかけ売りはしない。",
+ "events": [
+  {
+   "time": "00:00",
+   "name": "CB Consumer Confidence",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "New Home Sales",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "New Home Sales MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "52-Week Bill Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "52-Week Bill Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "52-Week Bill Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "20-Year Bond Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "20-Year Bond Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "20-Year Bond Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "06:30",
+   "name": "API Crude Oil Stock Change",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 5/1 ARM Contract Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 5/1 ARM Effective Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 15-Year Mortgage Contract Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 15-Year Mortgage Effective Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 15-Year Mortgage Points",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 30-Year Mortgage Rate",
+   "importance": "mid"
+  },
+  {
+   "time": "21:00",
+   "name": "MBA 5/1 ARM Points",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Personal Spending MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "PCE Services Prices ex Energy & Housing MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "PCE Prices ex Food, Energy & Housing MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "PCE Price Index MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Core PCE Price Index MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "PCE Price Index YoY",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Personal Income MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "GDP Price Index QoQ Final",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "GDP Growth Rate QoQ Final",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "PCE Prices ex Food, Energy & Housing QoQ Final",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "PCE Services Prices ex Energy & Housing QoQ Final",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Durable Goods Orders MoM",
+   "importance": "high"
+  },
+  {
+   "time": "22:30",
+   "name": "Durable Goods Orders Ex Transp MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "USDA Pork Net Export Sales",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "USDA Pork Gross Export Sales",
+   "importance": "mid"
+  },
+  {
+   "time": "22:30",
+   "name": "Initial Jobless Claims",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 83.0,
+   "b": 73.1,
+   "c": 49.1,
+   "purple": [
+    34.8,
+    30.2,
+    24.3,
+    17.6,
+    13.8
+   ],
+   "spread": 21.0,
+   "slope": 2.9,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1797975900
+  },
+  "h4": {
+   "a": 17.5,
+   "b": 13.1,
+   "c": 19.9,
+   "purple": [
+    41.7,
+    52.2,
+    57.5,
+    46.7,
+    37.9
+   ],
+   "spread": 19.6,
+   "slope": -3.0,
+   "trend": "down",
+   "cross": null,
+   "bar_t": 1797948000
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -16.03 ずらしたもの",
+  "足は先物（GC=F）をスポットに合わせて -16.03 ずらしたもの",
+  "作成時刻（JST 水曜 7:30 ごろ）は NY クローズ直後で、TradingView の最新足は火曜（12/22 NY クローズ）のもの。price・15分足・BOB EDGE は火曜の最終足の値。",
+  "prevHigh/prevLow は TradingView 日足の最後の完成足＝火曜（12/21〜22 NY）の高安。水曜の日足はまだ始まっていないため、最後の足を前日として使った。weekHigh/weekLow は今週の足（月・火）の高安。",
+  "BOB EDGE：15分は白 83・水色 73・紫上向き（広がり 21）で短期は反発中。4H は白 17・水色 13・紫下向き（広がり 20）で上位足は売り優勢。",
+  "経済指標は TradingView カレンダー（USD・重要度 mid 以上）で本日 33 件。0:00〜6:30 の 10 件は火曜分で終了済み。重要度 high は 22:30 に 5 件（コア PCE・個人所得・個人消費・GDP 確報・耐久財受注）。"
+ ]
+}
