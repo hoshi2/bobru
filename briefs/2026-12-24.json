@@ -1,0 +1,175 @@
+{
+ "symbol": "XAUUSD",
+ "date": "2026-12-24",
+ "source": "claude-code",
+ "asOf": "2026-12-23T22:33:48+00:00",
+ "price": 3625.635,
+ "trend": {
+  "daily": "down",
+  "h4": "down",
+  "h1": "range",
+  "m15": "range"
+ },
+ "ema": {
+  "tf": "h1",
+  "e10": 3610.09,
+  "e75": 3617.66,
+  "e200": 3653.38
+ },
+ "levels": {
+  "prevHigh": 3630.0,
+  "prevLow": 3567.93,
+  "weekHigh": 3690.31,
+  "weekLow": 3567.93,
+  "recentHigh": 3626.435,
+  "recentLow": 3565.835
+ },
+ "sessions": {
+  "asia": {
+   "high": null,
+   "low": null
+  },
+  "london": {
+   "high": 3612.835,
+   "low": 3565.835
+  },
+  "newyork": {
+   "high": 3626.435,
+   "low": 3565.835
+  }
+ },
+ "scenarios": {
+  "bull": "3630（前日高値）を1Hで上抜けて押し目を作ったら、その押し目でロングを検討。SLの目安は3610（1H EMA10）割れ、目標は3653（1H EMA200）手前。根拠は15分のBOB EDGE紫が上向きで広がり中、3568でダブルボトムの形。ただし4Hの紫は下向きなので戻り売りに対する逆張り寄り、軽めに。",
+  "bear": "3630付近で頭を押さえられ、15分の水色（b）が65〜80の帯まで下がって白（a）を下抜けたらショートを検討。SLの目安は3630の上、目標は3610→3590。根拠は日足・4Hが下向き、4Hの紫も下向き（戻りの範囲）。3610を割り込めば3568への再試しを意識。",
+  "noTrade": "3610〜3630の帯の中で揉み合っている間は見送り。15分のa/bが80超の過熱状態なので追いかけ買いはしない。12/24はクリスマスイブでNY短縮取引、流動性が薄く値が飛びやすいので小さめに。重要度highの指標は今日はなし（EIA在庫・入札はmid）。"
+ },
+ "bias": "wait",
+ "summary": "日足・4Hは下向きのまま、週安値3568付近で2日続けて反発し、前日高値3630の直下まで戻した場面。1HのEMA200（3653）が上の壁、3568がいちばん意識される下値。",
+ "events": [
+  {
+   "time": "00:00",
+   "name": "New Home Sales",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "New Home Sales MoM",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "4-Week Bill Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "4-Week Bill Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "00:00",
+   "name": "4-Week Bill Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Ethanol Production",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Ethanol Stocks",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Crude Oil Stocks Change",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Gasoline Stocks Change",
+   "importance": "mid"
+  },
+  {
+   "time": "00:30",
+   "name": "EIA Crude Oil Exports Change",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "2-Year FRN Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "2-Year FRN Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "01:30",
+   "name": "2-Year FRN Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "5-Year TIPS Auction Allotted at High",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "5-Year TIPS Auction Bid-to-Cover",
+   "importance": "mid"
+  },
+  {
+   "time": "03:00",
+   "name": "5-Year TIPS Auction Total Accepted",
+   "importance": "mid"
+  },
+  {
+   "time": "04:00",
+   "name": "Baker Hughes Gas Rig Count",
+   "importance": "mid"
+  }
+ ],
+ "bobEdge": {
+  "m15": {
+   "a": 83.9,
+   "b": 91.2,
+   "c": 80.4,
+   "purple": [
+    60.2,
+    62.2,
+    59.1,
+    52.2,
+    44.7
+   ],
+   "spread": 17.4,
+   "slope": 3.6,
+   "trend": "up",
+   "cross": null,
+   "bar_t": 1798062300
+  },
+  "h4": {
+   "a": 44.5,
+   "b": 17.3,
+   "c": 17.6,
+   "purple": [
+    35.0,
+    44.4,
+    53.7,
+    46.5,
+    38.3
+   ],
+   "spread": 18.7,
+   "slope": -3.0,
+   "trend": "down",
+   "cross": null,
+   "bar_t": 1798034400
+  }
+ },
+ "notes": [
+  "足は先物（GC=F）をスポットに合わせて -15.76 ずらしたもの",
+  "足は先物（GC=F）をスポットに合わせてずらしたもの。前日高安・週高安はTradingView（OANDA:XAUUSD）の値。重要度highの米指標なし。"
+ ]
+}
