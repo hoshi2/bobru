@@ -1,28 +1,28 @@
 {
  "symbol": "XAUUSD",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "claude-code",
- "asOf": "2026-12-23T22:33:48+00:00",
- "price": 3625.635,
+ "asOf": "2026-12-24T22:34:20+00:00",
+ "price": 3637.035,
  "trend": {
   "daily": "down",
   "h4": "down",
   "h1": "range",
-  "m15": "range"
+  "m15": "up"
  },
  "ema": {
   "tf": "h1",
-  "e10": 3610.09,
-  "e75": 3617.66,
-  "e200": 3653.38
+  "e10": 3634.03,
+  "e75": 3625.82,
+  "e200": 3656.36
  },
  "levels": {
-  "prevHigh": 3630.0,
-  "prevLow": 3567.93,
+  "prevHigh": 3662.565,
+  "prevLow": 3606.64,
   "weekHigh": 3690.31,
   "weekLow": 3567.93,
-  "recentHigh": 3626.435,
-  "recentLow": 3565.835
+  "recentHigh": 3652.835,
+  "recentLow": 3571.035
  },
  "sessions": {
   "asia": {
@@ -30,32 +30,22 @@
    "low": null
   },
   "london": {
-   "high": 3612.835,
-   "low": 3565.835
+   "high": 3652.835,
+   "low": 3634.735
   },
   "newyork": {
-   "high": 3626.435,
-   "low": 3565.835
+   "high": 3652.835,
+   "low": 3629.635
   }
  },
  "scenarios": {
-  "bull": "3630（前日高値）を1Hで上抜けて押し目を作ったら、その押し目でロングを検討。SLの目安は3610（1H EMA10）割れ、目標は3653（1H EMA200）手前。根拠は15分のBOB EDGE紫が上向きで広がり中、3568でダブルボトムの形。ただし4Hの紫は下向きなので戻り売りに対する逆張り寄り、軽めに。",
-  "bear": "3630付近で頭を押さえられ、15分の水色（b）が65〜80の帯まで下がって白（a）を下抜けたらショートを検討。SLの目安は3630の上、目標は3610→3590。根拠は日足・4Hが下向き、4Hの紫も下向き（戻りの範囲）。3610を割り込めば3568への再試しを意識。",
-  "noTrade": "3610〜3630の帯の中で揉み合っている間は見送り。15分のa/bが80超の過熱状態なので追いかけ買いはしない。12/24はクリスマスイブでNY短縮取引、流動性が薄く値が飛びやすいので小さめに。重要度highの指標は今日はなし（EIA在庫・入札はmid）。"
+  "bull": "再開後に3652〜3663（直近高値・前日高値・1H EMA200）を1Hで上抜けて押し目を作ったら、その押し目でロングを検討。SLの目安は3630（1H EMA10）割れ、目標は3690（週高値）手前。根拠は15分のBOB EDGE紫が上向き、水色（b）が30付近の帯から白（a）が上に抜ける順張り買いの形に近い。ただし4Hの紫は下向きなので戻りの範囲とみて軽めに。",
+  "bear": "3652〜3663で頭を押さえられ、15分の水色（b）が65〜80の帯まで上がって白（a）を下抜けたらショートを検討。SLの目安は3665の上、目標は3626（1H EMA75）→3607（前日安値）。3607を割り込めば3571〜3568（直近・週安値）への再試しを意識。根拠は日足・4Hが下向き、4Hの紫も下向きで広がり（19.8）はまだ縮小中。",
+  "noTrade": "12/25は金先物（Globex）・CFDとも休場で、再開は日本時間12/26朝（8時前後）。それまでは板が薄くスプレッドが広いので新規は見送り。再開後も3626〜3652の帯の中で揉み合っている間は入らない。4Hの紫が収束中（動く前）で15分と4Hの紫の向きが逆なので、方向が揃うまで待つ。重要度highの米指標は今日はなし（4週入札はmid・前日分）。"
  },
  "bias": "wait",
- "summary": "日足・4Hは下向きのまま、週安値3568付近で2日続けて反発し、前日高値3630の直下まで戻した場面。1HのEMA200（3653）が上の壁、3568がいちばん意識される下値。",
+ "summary": "日足・4Hは下向きのまま、前日（12/24）は3607から3663まで戻して3637で引けた場面。1HのEMA200（3656）と前日高値3663が上の壁、前日安値3607と週安値3568が下値のよりどころ。12/25はクリスマス休場で、まともに値が動くのは12/26朝の再開後。",
  "events": [
-  {
-   "time": "00:00",
-   "name": "New Home Sales",
-   "importance": "mid"
-  },
-  {
-   "time": "00:00",
-   "name": "New Home Sales MoM",
-   "importance": "mid"
-  },
   {
    "time": "00:00",
    "name": "4-Week Bill Auction Allotted at High",
@@ -70,106 +60,47 @@
    "time": "00:00",
    "name": "4-Week Bill Auction Total Accepted",
    "importance": "mid"
-  },
-  {
-   "time": "00:30",
-   "name": "EIA Ethanol Production",
-   "importance": "mid"
-  },
-  {
-   "time": "00:30",
-   "name": "EIA Ethanol Stocks",
-   "importance": "mid"
-  },
-  {
-   "time": "00:30",
-   "name": "EIA Crude Oil Stocks Change",
-   "importance": "mid"
-  },
-  {
-   "time": "00:30",
-   "name": "EIA Gasoline Stocks Change",
-   "importance": "mid"
-  },
-  {
-   "time": "00:30",
-   "name": "EIA Crude Oil Exports Change",
-   "importance": "mid"
-  },
-  {
-   "time": "01:30",
-   "name": "2-Year FRN Auction Allotted at High",
-   "importance": "mid"
-  },
-  {
-   "time": "01:30",
-   "name": "2-Year FRN Auction Bid-to-Cover",
-   "importance": "mid"
-  },
-  {
-   "time": "01:30",
-   "name": "2-Year FRN Auction Total Accepted",
-   "importance": "mid"
-  },
-  {
-   "time": "03:00",
-   "name": "5-Year TIPS Auction Allotted at High",
-   "importance": "mid"
-  },
-  {
-   "time": "03:00",
-   "name": "5-Year TIPS Auction Bid-to-Cover",
-   "importance": "mid"
-  },
-  {
-   "time": "03:00",
-   "name": "5-Year TIPS Auction Total Accepted",
-   "importance": "mid"
-  },
-  {
-   "time": "04:00",
-   "name": "Baker Hughes Gas Rig Count",
-   "importance": "mid"
   }
  ],
  "bobEdge": {
   "m15": {
-   "a": 83.9,
-   "b": 91.2,
-   "c": 80.4,
+   "a": 46.1,
+   "b": 30.3,
+   "c": 81.1,
    "purple": [
-    60.2,
-    62.2,
-    59.1,
-    52.2,
-    44.7
+    89.2,
+    88.6,
+    79.7,
+    70.8,
+    66.6
    ],
-   "spread": 17.4,
-   "slope": 3.6,
+   "spread": 22.6,
+   "slope": 2.1,
    "trend": "up",
    "cross": null,
-   "bar_t": 1798062300
+   "bar_t": 1798134300
   },
   "h4": {
-   "a": 44.5,
-   "b": 17.3,
-   "c": 17.6,
+   "a": 92.1,
+   "b": 42.9,
+   "c": 18.6,
    "purple": [
-    35.0,
-    44.4,
-    53.7,
-    46.5,
-    38.3
+    31.0,
+    41.0,
+    50.8,
+    46.4,
+    38.9
    ],
-   "spread": 18.7,
-   "slope": -3.0,
+   "spread": 19.8,
+   "slope": -2.6,
    "trend": "down",
    "cross": null,
-   "bar_t": 1798034400
+   "bar_t": 1798120800
   }
  },
  "notes": [
-  "足は先物（GC=F）をスポットに合わせて -15.76 ずらしたもの",
-  "足は先物（GC=F）をスポットに合わせてずらしたもの。前日高安・週高安はTradingView（OANDA:XAUUSD）の値。重要度highの米指標なし。"
+  "足は先物（GC=F）をスポットに合わせて -10.57 ずらしたもの",
+  "足は先物（GC=F）をスポットに合わせてずらしたもの。前日高安・週高安はTradingView（OANDA:XAUUSD）の値。",
+  "12/24はNY短縮取引で日足は新しい足がまだ立っていないため、前日高安は最新の日足（12/24セッション）を採用。12/25は休場。重要度highの米指標なし。"
  ]
 }
